@@ -5,7 +5,8 @@ The following peripherals become available to [CC:Tweaked](https://tweaked.cc/) 
 
 ___
 
-# Brass Depositor and Vendor
+
+## Brass Depositor and Vendor
 | Method                                                                                   | Description                                          |
 |------------------------------------------------------------------------------------------|------------------------------------------------------|
 | [`setCoinAmount(String coinName, int amount)`](#setcoinamountstring-coinname-int-amount) | Sets the price with the coinName provided and amount |
