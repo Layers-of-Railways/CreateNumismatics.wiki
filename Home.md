@@ -1,4 +1,4 @@
 Welcome to the CreateNumismatics wiki!
 
 ### For Users
-* [[Numismatic's ComputerCraft Integration|ComputerCraft Integration]]
+* [[Numismatic's ComputerCraft Integration|ComputerCraft-Integration]]
