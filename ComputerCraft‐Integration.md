@@ -3,10 +3,10 @@ The following peripherals become available to [CC:Tweaked](https://tweaked.cc/) 
 # Brass Depositor
 | Method                                                         | Description                                          |
 |----------------------------------------------------------------|------------------------------------------------------|
-| [`setCoinAmount(String coinName, int amount)`](#setCoinAmount) | Sets the price with the coinName provided and amount |
-| [`setTotalPrice(int spurAmount)`](#setTotalPrice)              | Sets the total price                                 |
+| [`setCoinAmount(String coinName, int amount)`](#setcoinamountstring-coinname-int-amount) | Sets the price with the coinName provided and amount |
+| [`setTotalPrice(int spurAmount)`](#settotalpriceint-spuramount)              | Sets the total price                                 |
 | [`getTotalPrice()`](#getTotalPrice)                            | Get the total price                                  |
-| [`getPrice(String coinName)`](#getPrice)                       | Get the price with the coinName provided             |
+| [`getPrice(String coinName)`](#getpricestring-coinname)                       | Get the price with the coinName provided             |
 
 ---
 ### `setCoinAmount(String coinName, int amount)`
