@@ -1,3 +1,6 @@
+> [!CAUTION] <h1>
+> **This is a 1.0.7 feature**
+
 The following peripherals become available to [CC:Tweaked](https://tweaked.cc/) when Numismatics is installed:
 
 * [Brass Depositor](#brass-depositor-and-vendor)
