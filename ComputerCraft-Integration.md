@@ -6,6 +6,7 @@ The following peripherals become available to [CC:Tweaked](https://tweaked.cc/) 
 
 * [Brass Depositor](#brass-depositor-and-vendor)
 * [Vendor](#brass-depositor-and-vendor)
+* [Bank Terminal](#bank-terminal)
 
 ___
 
@@ -36,3 +37,36 @@ Get the price of the attached block in the coinName provided.
 
 **Returns**
 - `number` The total price in the provided coinName
+
+---
+
+<br/>
+
+## Bank Terminal
+| Method                                                                                                                                                                             | Description                                                                       |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| [`getBalance(String accountID)`](#getbalancestring-accountid)                                                                                                                      | Gets the balance (in spurs) of the specified account                              |
+| [`getMaxAvailableWithdrawal(String accountID, String authorizationID)`](#getmaxavailablewithdrawalstring-accountid-string-authorizationid)                                         | Gets the maximum number of spurs that can be withdrawn from the specified account |
+| [`transfer(String fromAccountID, String fromAuthorizationID, String toAccountID, int amount)`](#transferstringfromaccountid-stringfromauthorizationid-stringtoaccountid-intamount) | Transfer `amount` spurs between the specified accounts                            |
+
+---
+### `getBalance(String accountID)`
+Get the balance of the specified account.
+
+Throws an error if the account is not found.
+
+**Returns**
+- `number` The balance of the account in spurs
+
+### `getMaxAvailableWithdrawal(String accountID, String authorizationID)`
+Get the maximum number of spurs that can be withdrawn from the specified account. The Sub Account specified by `authorizationID` must be set to Authorization Type `Anybody`, otherwise the amount will be 0.
+
+Throws an error if the account is not found
+
+**Returns**
+- `number` The maximum number of spurs that can be withdrawn from the account (the minimum of the account balance and remaining spend limit, if applicable)
+
+### `transfer(String fromAccountID, String fromAuthorizationID, String toAccountID, int amount)`
+Transfer `amount` spurs between the specified accounts. The Sub Account specified by `fromAuthorizationID` must be set to Authorization Type `Anybody`.
+
+Throws an error if accounts are not found, if the Sub Account isn't authorized, or if there is insufficient balance.
