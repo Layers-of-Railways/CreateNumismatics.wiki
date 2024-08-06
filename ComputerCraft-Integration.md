@@ -50,13 +50,41 @@ Get the price of the attached block in the coinName provided.
 | [`transfer(String fromAccountID, String fromAuthorizationID, String toAccountID, int amount)`](#transferstringfromaccountid-stringfromauthorizationid-stringtoaccountid-intamount) | Transfer `amount` spurs between the specified accounts                            |
 
 ---
+## `getAccounts()`
+Gets a list of UUIDs for all accounts.
+#### **Returns**
+ - `list` of UUIDs for all accounts.
+
+## `getAccountLabel(String accountID)`
+Get the label of the specified account.
+
+Throws an error if the account is not found.
+#### **Returns**
+- `string` the name of the specified account.
+
+## `isPlayerOwned(String accountID)`
+Whether a player owns the specified account or not.
+#### **Returns**
+ - `bool` true if account is player-owned, false if not.
+
 ### `getBalance(String accountID)`
 Get the balance of the specified account.
 
 Throws an error if the account is not found.
-
-**Returns**
+#### **Returns**
 - `number` The balance of the account in spurs
+
+## `getSubAccounts(String accountID)`
+Gives a list of UUIDs for any sub-accounts inside of specified account.
+Only displays sub-accounts with authorisation type set to `Anybody`.
+#### **Returns**
+- `list` of UUIDs for sub-accounts
+
+### `getSubAccountLabel(String accountID, String authorizationID)`
+Returns the name for the specified sub-account inside of the specified account.
+Authorisation type must be set to `Anybody` otherwise will throw an error.
+#### **Returns**
+- `string` the name of the specified sub-account.
 
 ### `getMaxAvailableWithdrawal(String accountID, String authorizationID)`
 Get the maximum number of spurs that can be withdrawn from the specified account. The Sub Account specified by `authorizationID` must be set to Authorization Type `Anybody`, otherwise the amount will be 0.
