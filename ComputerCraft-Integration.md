@@ -1,5 +1,5 @@
 > [!CAUTION] <h1>
-> **This is a 1.0.7 feature**
+> **This is a 1.1.0 feature**
 > and currently is not in any public release
 
 The following peripherals become available to [CC:Tweaked](https://tweaked.cc/) when Numismatics is installed:
